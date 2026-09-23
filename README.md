@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Arial&weight=500&size=22&pause=1200&color=374151&center=true&vCenter=true&width=700&lines=BCA+Student;Aspiring+Data+Analyst;Data+Science;Web+Developer;Turning+Data+Into+Insights" />
+  <img src="https://readme-typing-svg.demolab.com/?font=Arial&weight=500&size=22&pause=1200&color=374151&center=true&vCenter=true&width=700&lines=BCA+Student;Data+Science;Data+Analyst;Web+Developer;Full+Stack;Turning+Data+Into+Insights" />
 </p>
 
 <p align="center">
@@ -26,14 +26,14 @@
 
 ## About Me
 
-I'm a BCA student with a strong interest in **Data Analytics, Data Science, and Web Development**. I enjoy working with data, building practical projects, and developing solutions that combine technical skills with real-world applications.
+I'm a BCA student with a strong interest in **Data Science , Data Analytics , Full Stack and Web Development**. I enjoy working with data, building practical projects, and developing solutions that combine technical skills with real-world applications.
 
 * BCA Student
-* Interested in **Data Analytics & Data Science**
+* 
 * Skilled in **Python, SQL, Excel, Power BI, HTML, CSS & JavaScript**
-* Building projects involving **data analysis, visualization and web development**
-* Currently strengthening my skills in **SQL, Python, Power BI and Data Science**
-* Preparing for opportunities in **Data Analytics, Data Science & Web Development**
+* Building projects involving **data science , data analysis, full stack and web development**
+* Currently strengthening my skills in **SQL, Python, JavaScript and Data Science**
+* Preparing for opportunities in **Data Science , Data Analytics , Full Stack & Web Development**
 * Reach me at **[jask90067@gmail.com](mailto:jask90067@gmail.com)**
 
 ---
@@ -128,17 +128,17 @@ A lightweight, single-file blog system where posts can be written in Markdown an
 
 ## Currently
 
-* Building end-to-end **data analytics & web development projects**
-* Strengthening **SQL, Python, Power BI & Data Science**
+* Building end-to-end **full stack , data analytics & web development projects**
+* Strengthening **SQL, Python, React , HTML , CSS , Power BI & Data Science**
 * Exploring **data visualization, EDA and machine learning**
-* Preparing my portfolio for **Data Analyst, Data Science & Web Developer roles**
+* Preparing my portfolio for **Data Analyst, Data Science , Full Stack & Web Developer roles**
 
 ---
 
 ## Goals
 
-* Build impactful, real-world **data analytics & data science projects**
-* Become strong in **SQL, Python and data visualization**
+
+* Become strong in **SQL, Javascript , React , Python and data visualization**
 * Develop practical **web development** skills
 * Build a strong portfolio for **internships and placements**
 * Start a career in the **IT industry**
