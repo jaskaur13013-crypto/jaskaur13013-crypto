@@ -29,7 +29,6 @@
 I'm a BCA student with a strong interest in **Data Science , Data Analytics , Full Stack and Web Development**. I enjoy working with data, building practical projects, and developing solutions that combine technical skills with real-world applications.
 
 * BCA Student
-* 
 * Skilled in **Python, SQL, Excel, Power BI, HTML, CSS & JavaScript**
 * Building projects involving **data science , data analysis, full stack and web development**
 * Currently strengthening my skills in **SQL, Python, JavaScript and Data Science**
