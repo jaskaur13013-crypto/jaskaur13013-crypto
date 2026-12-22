@@ -24,7 +24,7 @@
 
 ---
 
-## About Me
+## Hey! Jasmeet on this side.
 
 I'm a BCA student with a strong interest in **Data Science , Data Analytics , Full Stack and Web Development**. I enjoy working with data, building practical projects, and developing solutions that combine technical skills with real-world applications.
 
